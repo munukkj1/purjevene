@@ -1,0 +1,56 @@
+/*--------------------------------*- C++ -*----------------------------------*\
+  =========                 |
+  \\      /  F ield         | OpenFOAM: The Open Source CFD Toolbox
+   \\    /   O peration     | Website:  https://openfoam.org
+    \\  /    A nd           | Version:  dev
+     \\/     M anipulation  |
+\*---------------------------------------------------------------------------*/
+FoamFile
+{
+    format      ascii;
+    class       volScalarField;
+    location	"0";
+    object      k;
+}
+// * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * //
+
+dimensions      [0 2 -2 0 0 0 0];
+
+internalField   uniform 0.1007;
+
+// oli aiemmin 2.4e-3 mutta se on mahdollisesti turhan vähän. atmBoundaryLayer sivun kaavoja käyttäen (eli pyyttonskriptiä) saadaan 0.1007      //laitoin tänne saman kuin inletille, tuskin se ainakaan vähempää on.
+
+boundaryField
+{
+    inlet
+    {
+        type            fixedValue;
+        value           $internalField;
+        //Aattelin että se turbulenssin intensiteetti olisi luokkaa 1% (matala), sillä alavirrassa ei ole mitään erityisiä esteitä tai muita ja toisaalta tuulen nopeus on varsin maltillinen. Oletetaan karakteristiseksi tuulen nopeudeksi 4 m/s. Tällöin isotrooppiselle turbulenssille saadaan k arvoksi k=3/2(I*u)**2 = 0.0024
+        //LÄHTEET
+        //https://www.openfoam.com/documentation/guides/latest/doc/guide-turbulence-ras-k-omega-sst.html
+        //https://www.cfd-online.com/Wiki/Turbulence_intensity
+    }
+
+
+    "(outlet|top|sides)"
+    {
+        type                zeroGradient;
+    }
+
+    "(mainsail|jib|hull)(1|2)?"
+    {
+        type                fixedValue;
+        value               uniform 0;
+    }
+    
+    sea
+    {
+        type                fixedValue;
+        value               uniform 0;
+    }
+    
+
+}
+
+// ************************************************************************* //

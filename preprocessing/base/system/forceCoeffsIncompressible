@@ -1,0 +1,134 @@
+/*--------------------------------*- C++ -*----------------------------------*\
+  =========                 |
+  \\      /  F ield         | OpenFOAM: The Open Source CFD Toolbox
+   \\    /   O peration     | Website:  https://openfoam.org
+    \\  /    A nd           | Version:  dev
+     \\/     M anipulation  |
+-------------------------------------------------------------------------------
+Description
+    Calculates lift, drag and moment coefficients by summing forces on
+    specified patches for a case where the solver is incompressible; i.e.,
+    pressure is kinematic and has units of m^2/s^2.
+
+\*---------------------------------------------------------------------------*/
+
+//dokumentaatio: https://www.openfoam.com/documentation/guides/latest/doc/guide-fos-forces-force-coeffs.html
+
+
+forceCoeffs_jib1
+{
+	boatAngle 20; // deg
+#includeEtc "caseDicts/postProcessing/forces/forceCoeffsIncompressible.cfg"
+
+	patches     ( jib1 ); // Names of patches on which to calculate forces
+
+	magUInf     7.518;      // Lienee mielekkäintä käyttää nopeusprofiilin arvoa referenssikorkeudella (compute_inlet_profile.py printtaa sen)
+	lRef        1;         // Reference length scale for moment calculations; Mahdollisesti purjeen korkeus? Tätä ei käytetä varmaan nyt?
+								// e.g., 1 m
+	//													v korvaa $boat_anglella v
+	Aref        #calc "0.5 * (6.0554 + 0.0) * sin(degToRad($boatAngle))";         // Reference area; ns. "frontal area" eli purjeen pinta-ala tuulen suunnasta katsottuna
+
+	CofR        (0 0 0);         // Centre of rotation; e.g., (0 0 0)
+
+	liftDir     (0 -1 0);      // aina 90 astetta ylävirran nopeuteen nähden (ei riipu veneen kulmasta)
+	dragDir     (-1 0 0);      // samaan suuntaan kuin ylävirran nopeus (-x-suuntaan)
+	pitchAxis   (0 0 1);    // Pitch axis; e.g., (0 1 0)
+}
+forceCoeffs_mainsail1
+{
+	boatAngle 20; // deg
+#includeEtc "caseDicts/postProcessing/forces/forceCoeffsIncompressible.cfg"
+
+	patches     ( mainsail1 ); // Names of patches on which to calculate forces
+
+	magUInf     7.518;      // Lienee mielekkäintä käyttää nopeusprofiilin arvoa referenssikorkeudella (compute_inlet_profile.py printtaa sen)
+	lRef        1;         // Reference length scale for moment calculations; Mahdollisesti purjeen korkeus? Tätä ei käytetä varmaan nyt?
+								// e.g., 1 m
+	//													v korvaa $boat_anglella v
+	Aref        #calc "0.5 * (0.0 + 16.2866) * sin(degToRad($boatAngle))";         // Reference area; ns. "frontal area" eli purjeen pinta-ala tuulen suunnasta katsottuna
+
+	CofR        (0 0 0);         // Centre of rotation; e.g., (0 0 0)
+
+	liftDir     (0 -1 0);      // aina 90 astetta ylävirran nopeuteen nähden (ei riipu veneen kulmasta)
+	dragDir     (-1 0 0);      // samaan suuntaan kuin ylävirran nopeus (-x-suuntaan)
+	pitchAxis   (0 0 1);    // Pitch axis; e.g., (0 1 0)
+}
+forceCoeffs_rig1
+{
+	boatAngle 20; // deg
+#includeEtc "caseDicts/postProcessing/forces/forceCoeffsIncompressible.cfg"
+
+	patches     ( mainsail1 jib1 ); // Names of patches on which to calculate forces
+
+	magUInf     7.518;      // Lienee mielekkäintä käyttää nopeusprofiilin arvoa referenssikorkeudella (compute_inlet_profile.py printtaa sen)
+	lRef        1;         // Reference length scale for moment calculations; Mahdollisesti purjeen korkeus? Tätä ei käytetä varmaan nyt?
+								// e.g., 1 m
+	//													v korvaa $boat_anglella v
+	Aref        #calc "0.5 * (6.0554 + 16.2866) * sin(degToRad($boatAngle))";         // Reference area; ns. "frontal area" eli purjeen pinta-ala tuulen suunnasta katsottuna
+
+	CofR        (0 0 0);         // Centre of rotation; e.g., (0 0 0)
+
+	liftDir     (0 -1 0);      // aina 90 astetta ylävirran nopeuteen nähden (ei riipu veneen kulmasta)
+	dragDir     (-1 0 0);      // samaan suuntaan kuin ylävirran nopeus (-x-suuntaan)
+	pitchAxis   (0 0 1);    // Pitch axis; e.g., (0 1 0)
+}
+
+forceCoeffs_jib2
+{
+	boatAngle 20; // deg
+#includeEtc "caseDicts/postProcessing/forces/forceCoeffsIncompressible.cfg"
+
+	patches     ( jib2 ); // Names of patches on which to calculate forces
+
+	magUInf     7.518;      // Lienee mielekkäintä käyttää nopeusprofiilin arvoa referenssikorkeudella (compute_inlet_profile.py printtaa sen)
+	lRef        1;         // Reference length scale for moment calculations; Mahdollisesti purjeen korkeus? Tätä ei käytetä varmaan nyt?
+								// e.g., 1 m
+	//													v korvaa $boat_anglella v
+	Aref        #calc "0.5 * (6.0554 + 0.0) * sin(degToRad($boatAngle))";         // Reference area; ns. "frontal area" eli purjeen pinta-ala tuulen suunnasta katsottuna
+
+	CofR        (0 0 0);         // Centre of rotation; e.g., (0 0 0)
+
+	liftDir     (0 -1 0);      // aina 90 astetta ylävirran nopeuteen nähden (ei riipu veneen kulmasta)
+	dragDir     (-1 0 0);      // samaan suuntaan kuin ylävirran nopeus (-x-suuntaan)
+	pitchAxis   (0 0 1);    // Pitch axis; e.g., (0 1 0)
+}
+forceCoeffs_mainsail2
+{
+	boatAngle 20; // deg
+#includeEtc "caseDicts/postProcessing/forces/forceCoeffsIncompressible.cfg"
+
+	patches     ( mainsail2 ); // Names of patches on which to calculate forces
+
+	magUInf     7.518;      // Lienee mielekkäintä käyttää nopeusprofiilin arvoa referenssikorkeudella (compute_inlet_profile.py printtaa sen)
+	lRef        1;         // Reference length scale for moment calculations; Mahdollisesti purjeen korkeus? Tätä ei käytetä varmaan nyt?
+								// e.g., 1 m
+	//													v korvaa $boat_anglella v
+	Aref        #calc "0.5 * (0.0 + 16.2866) * sin(degToRad($boatAngle))";         // Reference area; ns. "frontal area" eli purjeen pinta-ala tuulen suunnasta katsottuna
+
+	CofR        (0 0 0);         // Centre of rotation; e.g., (0 0 0)
+
+	liftDir     (0 -1 0);      // aina 90 astetta ylävirran nopeuteen nähden (ei riipu veneen kulmasta)
+	dragDir     (-1 0 0);      // samaan suuntaan kuin ylävirran nopeus (-x-suuntaan)
+	pitchAxis   (0 0 1);    // Pitch axis; e.g., (0 1 0)
+}
+forceCoeffs_rig2
+{
+	boatAngle 20; // deg
+#includeEtc "caseDicts/postProcessing/forces/forceCoeffsIncompressible.cfg"
+
+	patches     ( mainsail2 jib2 ); // Names of patches on which to calculate forces
+
+	magUInf     7.518;      // Lienee mielekkäintä käyttää nopeusprofiilin arvoa referenssikorkeudella (compute_inlet_profile.py printtaa sen)
+	lRef        1;         // Reference length scale for moment calculations; Mahdollisesti purjeen korkeus? Tätä ei käytetä varmaan nyt?
+								// e.g., 1 m
+	//													v korvaa $boat_anglella v
+	Aref        #calc "0.5 * (6.0554 + 16.2866) * sin(degToRad($boatAngle))";         // Reference area; ns. "frontal area" eli purjeen pinta-ala tuulen suunnasta katsottuna
+
+	CofR        (0 0 0);         // Centre of rotation; e.g., (0 0 0)
+
+	liftDir     (0 -1 0);      // aina 90 astetta ylävirran nopeuteen nähden (ei riipu veneen kulmasta)
+	dragDir     (-1 0 0);      // samaan suuntaan kuin ylävirran nopeus (-x-suuntaan)
+	pitchAxis   (0 0 1);    // Pitch axis; e.g., (0 1 0)
+}
+
+// ************************************************************************* //

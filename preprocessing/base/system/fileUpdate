@@ -1,0 +1,13 @@
+fileUpdate
+{
+	type              timeActivatedFileUpdate;
+	libs              ("libutilityFunctionObjects.so");
+	writeControl      timeStep;
+	writeInterval     1;
+	fileToUpdate      "$FOAM_CASE/system/fvSchemes";
+	timeVsFile
+	(
+		(-1 "$FOAM_CASE/system/fvSchemes.upwind")
+		(700 "$FOAM_CASE/system/fvSchemes.linear")  // Vaihdetaan 7 sekunnin jälkeen, joka .01 aika-askeeleella on 700 iteraatiota
+	);
+}

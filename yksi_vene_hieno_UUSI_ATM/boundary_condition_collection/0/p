@@ -1,0 +1,48 @@
+/*--------------------------------*- C++ -*----------------------------------*\
+  =========                 |
+  \\      /  F ield         | OpenFOAM: The Open Source CFD Toolbox
+   \\    /   O peration     | Website:  https://openfoam.org
+    \\  /    A nd           | Version:  dev
+     \\/     M anipulation  |
+\*---------------------------------------------------------------------------*/
+FoamFile
+{
+    format      ascii;
+    class       volScalarField;
+    object      p;
+}
+// * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * //
+
+dimensions      [0 2 -2 0 0 0 0];
+
+internalField   uniform 0;
+
+boundaryField
+{
+    inlet
+    {
+        type            zeroGradient;      //Tommi meinas että paineella ja nopeudella kannattaa olla eri pääyissä zerogradient ja fixedValue
+    }
+
+    outlet
+    {
+        type            fixedValue;
+        value           uniform 0;
+    }
+
+    "(mainsail1|jib1|hull1|sea)"
+    {
+        type            zeroGradient;
+    }
+    
+    "(top|sides)"
+    {
+    	//Mä aattelin, että zeroGradient olis parempi kun se ei tietyllä tapaa rajoita
+    	// virtausta yhtä paljon kuin vakio arvo, mut tää on vähän mutuilua ja tota voi 
+    	//muuttaa jos haluu.
+        type 		zeroGradient;
+    }
+	
+}
+
+// ************************************************************************* //

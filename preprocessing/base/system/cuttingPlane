@@ -1,0 +1,71 @@
+/*--------------------------------*- C++ -*----------------------------------*\
+  =========                 |
+  \\      /  F ield         | OpenFOAM: The Open Source CFD Toolbox
+   \\    /   O peration     | Website:  https://openfoam.org
+    \\  /    A nd           | Version:  dev
+     \\/     M anipulation  |
+\*---------------------------------------------------------------------------*/
+
+cuttingPlane
+{
+    type            surfaces;
+    libs            ("libsampling.so");
+    writeControl    writeTime;
+
+    surfaceFormat   raw;
+    fields          ( p U );
+
+    interpolationScheme cellPoint;
+
+    surfaces
+    (
+        PlaneA
+        {
+            type            cutPlane;
+            planeType       pointAndNormal;
+            point           (0 0 2.5);
+            normal          (0 0 1);
+            interpolate     false;
+        }
+        PlaneB
+        {
+            type            cutPlane;
+            planeType       pointAndNormal;
+            point           (0 0 3.5);
+            normal          (0 0 1);
+            interpolate     false;
+        }
+        PlaneC
+        {
+            type            cutPlane;
+            planeType       pointAndNormal;
+            point           (0 0 4.5);
+            normal          (0 0 1);
+            interpolate     false;
+        }
+        PlaneC
+        {
+            type            cutPlane;
+            planeType       pointAndNormal;
+            point           (0 0 2);
+            normal          (0 0 1);
+            interpolate     false;
+        }
+        PlaneC
+        {
+            type            cutPlane;
+            planeType       pointAndNormal;
+            point           (0 0 3);
+            normal          (0 0 1);
+            interpolate     false;
+        }
+        PlaneC
+        {
+            type            cutPlane;
+            planeType       pointAndNormal;
+            point           (0 0 4);
+            normal          (0 0 1);
+            interpolate     false;
+        }
+    );
+}

@@ -1,0 +1,924 @@
+/*---------------------------------------------------------------------------*\
+  =========                 |
+  \\      /  F ield         | OpenFOAM: The Open Source CFD Toolbox
+   \\    /   O peration     | Website:  https://openfoam.org
+    \\  /    A nd           | Version:  dev
+     \\/     M anipulation  |
+\*---------------------------------------------------------------------------*/
+Build  : dev-075c358fb902
+Exec   : surfaceTransformPoints translate=(2  1 0) boat.stl boat1.stl
+Date   : Nov 23 2023
+Time   : 20:48:51
+Host   : "brute"
+PID    : 2149808
+I/O    : uncollated
+Case   : /m/work/scratch/koodinimi_KeltainenJaansarkija/yksi_vene_hieno_UUSI_ATM/constant/geometry
+nProcs : 1
+sigFpe : Enabling floating point exception trapping (FOAM_SIGFPE).
+fileModificationChecking : Monitoring run-time modified files using timeStampMaster (fileModificationSkew 10)
+allowSystemOperations : Allowing user-supplied system call operations
+
+// * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * //
+Reading surf from "boat.stl" ...
+Writing surf to "boat1.stl" ...
+End
+
+/*---------------------------------------------------------------------------*\
+  =========                 |
+  \\      /  F ield         | OpenFOAM: The Open Source CFD Toolbox
+   \\    /   O peration     | Website:  https://openfoam.org
+    \\  /    A nd           | Version:  dev
+     \\/     M anipulation  |
+\*---------------------------------------------------------------------------*/
+Build  : dev-075c358fb902
+Exec   : surfaceTransformPoints Rz=-20 boats.stl boats.stl
+Date   : Nov 23 2023
+Time   : 20:48:52
+Host   : "brute"
+PID    : 2149811
+I/O    : uncollated
+Case   : /m/work/scratch/koodinimi_KeltainenJaansarkija/yksi_vene_hieno_UUSI_ATM/constant/geometry
+nProcs : 1
+sigFpe : Enabling floating point exception trapping (FOAM_SIGFPE).
+fileModificationChecking : Monitoring run-time modified files using timeStampMaster (fileModificationSkew 10)
+allowSystemOperations : Allowing user-supplied system call operations
+
+// * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * //
+Reading surf from "boats.stl" ...
+Writing surf to "boats.stl" ...
+End
+
+/*---------------------------------------------------------------------------*\
+  =========                 |
+  \\      /  F ield         | OpenFOAM: The Open Source CFD Toolbox
+   \\    /   O peration     | Website:  https://openfoam.org
+    \\  /    A nd           | Version:  dev
+     \\/     M anipulation  |
+\*---------------------------------------------------------------------------*/
+Build  : dev-075c358fb902
+Exec   : surfaceTransformPoints translate=(0 0 -0.7) boats.stl boats.stl
+Date   : Nov 23 2023
+Time   : 20:48:53
+Host   : "brute"
+PID    : 2149812
+I/O    : uncollated
+Case   : /m/work/scratch/koodinimi_KeltainenJaansarkija/yksi_vene_hieno_UUSI_ATM/constant/geometry
+nProcs : 1
+sigFpe : Enabling floating point exception trapping (FOAM_SIGFPE).
+fileModificationChecking : Monitoring run-time modified files using timeStampMaster (fileModificationSkew 10)
+allowSystemOperations : Allowing user-supplied system call operations
+
+// * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * //
+Reading surf from "boats.stl" ...
+Writing surf to "boats.stl" ...
+End
+
+/*---------------------------------------------------------------------------*\
+  =========                 |
+  \\      /  F ield         | OpenFOAM: The Open Source CFD Toolbox
+   \\    /   O peration     | Website:  https://openfoam.org
+    \\  /    A nd           | Version:  dev
+     \\/     M anipulation  |
+\*---------------------------------------------------------------------------*/
+Build  : dev-075c358fb902
+Exec   : blockMesh
+Date   : Nov 23 2023
+Time   : 20:48:53
+Host   : "brute"
+PID    : 2149821
+I/O    : uncollated
+Case   : /m/work/scratch/koodinimi_KeltainenJaansarkija/yksi_vene_hieno_UUSI_ATM
+nProcs : 1
+sigFpe : Enabling floating point exception trapping (FOAM_SIGFPE).
+fileModificationChecking : Monitoring run-time modified files using timeStampMaster (fileModificationSkew 10)
+allowSystemOperations : Allowing user-supplied system call operations
+
+// * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * //
+Create time
+
+Expanding #calc at line 29 in file "/m/work/scratch/koodinimi_KeltainenJaansarkija/yksi_vene_hieno_UUSI_ATM/system/controlDict/functions/forceCoeffs_jib1"
+Expanding #calc at line 48 in file "/m/work/scratch/koodinimi_KeltainenJaansarkija/yksi_vene_hieno_UUSI_ATM/system/controlDict/functions/forceCoeffs_mainsail1"
+Expanding #calc at line 67 in file "/m/work/scratch/koodinimi_KeltainenJaansarkija/yksi_vene_hieno_UUSI_ATM/system/controlDict/functions/forceCoeffs_rig1"
+Reading "blockMeshDict"
+
+Creating block mesh from
+    "system/blockMeshDict"
+No non-linear block edges defined
+No non-planar block faces defined
+Creating topology blocks
+Creating topology patches
+
+Creating block mesh topology
+
+Check topology
+
+	Basic statistics
+		Number of internal faces : 0
+		Number of boundary faces : 6
+		Number of defined boundary faces : 6
+		Number of undefined boundary faces : 0
+	Checking patch -> block consistency
+
+Creating block offsets
+Creating merge list .
+
+Creating polyMesh from blockMesh
+Creating patches
+Creating cells
+Creating points with scale 1
+    Block 0 cell size :
+        i : 1.25
+        j : 1.5
+        k : 0.5
+
+There are no merge patch pairs edges
+
+Writing polyMesh
+----------------
+Mesh Information
+----------------
+  boundingBox: (-30 -15 0) (20 15 10)
+  nPoints: 18081
+  nCells: 16000
+  nFaces: 50000
+  nInternalFaces: 46000
+----------------
+Patches
+----------------
+  patch 0 (start: 46000 size: 400) name: outlet
+  patch 1 (start: 46400 size: 400) name: inlet
+  patch 2 (start: 46800 size: 1600) name: sides
+  patch 3 (start: 48400 size: 800) name: sea
+  patch 4 (start: 49200 size: 800) name: top
+
+End
+
+/*---------------------------------------------------------------------------*\
+  =========                 |
+  \\      /  F ield         | OpenFOAM: The Open Source CFD Toolbox
+   \\    /   O peration     | Website:  https://openfoam.org
+    \\  /    A nd           | Version:  dev
+     \\/     M anipulation  |
+\*---------------------------------------------------------------------------*/
+Build  : dev-075c358fb902
+Exec   : snappyHexMesh
+Date   : Nov 23 2023
+Time   : 20:48:54
+Host   : "brute"
+PID    : 2149822
+I/O    : uncollated
+Case   : /m/work/scratch/koodinimi_KeltainenJaansarkija/yksi_vene_hieno_UUSI_ATM
+nProcs : 1
+sigFpe : Enabling floating point exception trapping (FOAM_SIGFPE).
+fileModificationChecking : Monitoring run-time modified files using timeStampMaster (fileModificationSkew 10)
+allowSystemOperations : Allowing user-supplied system call operations
+
+// * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * //
+Create time
+
+Expanding #calc at line 29 in file "/m/work/scratch/koodinimi_KeltainenJaansarkija/yksi_vene_hieno_UUSI_ATM/system/controlDict/functions/forceCoeffs_jib1"
+Expanding #calc at line 48 in file "/m/work/scratch/koodinimi_KeltainenJaansarkija/yksi_vene_hieno_UUSI_ATM/system/controlDict/functions/forceCoeffs_mainsail1"
+Expanding #calc at line 67 in file "/m/work/scratch/koodinimi_KeltainenJaansarkija/yksi_vene_hieno_UUSI_ATM/system/controlDict/functions/forceCoeffs_rig1"
+Create mesh for time = 10
+
+Read mesh in = 0.17445 s
+Reading "snappyHexMeshDict"
+
+
+Overall mesh bounding box  : (-30 -15 0) (20 15 10)
+Relative tolerance         : 1e-06
+Absolute matching distance : 5.9160797831e-05
+
+Reading refinement surfaces...
+Read refinement surfaces in = 0.157745 s
+
+Reading refinement regions...
+Refinement level 3 for all cells inside refineMentBox
+Read refinement regions in = 8.7e-05 s
+
+Reading features...
+Read features in = 1.7e-05 s
+
+
+Determining initial surface intersections
+-----------------------------------------
+
+Edge intersection testing:
+    Number of edges             : 50000
+    Number of edges to retest   : 50000
+    Number of intersected edges : 23
+Calculated surface intersections in = 0.231586 s
+
+Initial mesh : cells:16000  faces:50000  points:18081
+Cells per refinement level:
+    0	16000
+
+Adding patches for surface regions
+----------------------------------
+
+Patch Type                Region                        
+----- ----                ------                        
+boats:
+
+5     wall                hull1                         
+6     wall                jib1                          
+7     wall                mainsail1                     
+
+Added patches in = 0.001756 s
+
+Selecting distributor none
+Cell selection insidePoints: 1((0 0 0))
+
+Refinement phase
+----------------
+
+Found point (0 0 0) in cell 383 on processor 0
+
+Surface refinement iteration 0
+------------------------------
+
+Marked for refinement due to surface intersection          : 36 cells.
+Determined cells to refine in = 0.100838 s
+Selected for refinement : 36 cells (out of 16000)
+Edge intersection testing:
+    Number of edges             : 50936
+    Number of edges to retest   : 1457
+    Number of intersected edges : 93
+Refined mesh in = 0.04781 s
+After refinement surface refinement iteration 0 : cells:16252  faces:50936  points:18540
+Cells per refinement level:
+    0	15964
+    1	288
+
+Surface refinement iteration 1
+------------------------------
+
+Marked for refinement due to surface intersection          : 114 cells.
+Determined cells to refine in = 0.00115 s
+Selected for refinement : 148 cells (out of 16252)
+Edge intersection testing:
+    Number of edges             : 54563
+    Number of edges to retest   : 5083
+    Number of intersected edges : 412
+Refined mesh in = 0.063067 s
+After refinement surface refinement iteration 1 : cells:17288  faces:54563  points:20135
+Cells per refinement level:
+    0	15921
+    1	527
+    2	840
+
+Surface refinement iteration 2
+------------------------------
+
+Marked for refinement due to surface intersection          : 495 cells.
+Determined cells to refine in = 0.003713 s
+Selected for refinement : 600 cells (out of 17288)
+Edge intersection testing:
+    Number of edges             : 68693
+    Number of edges to retest   : 19080
+    Number of intersected edges : 1770
+Refined mesh in = 0.121644 s
+After refinement surface refinement iteration 2 : cells:21488  faces:68693  points:25950
+Cells per refinement level:
+    0	15881
+    1	700
+    2	1603
+    3	3304
+
+Surface refinement iteration 3
+------------------------------
+
+Marked for refinement due to surface intersection          : 2150 cells.
+Determined cells to refine in = 0.004816 s
+Selected for refinement : 2431 cells (out of 21488)
+Edge intersection testing:
+    Number of edges             : 125111
+    Number of edges to retest   : 73685
+    Number of intersected edges : 8074
+Refined mesh in = 0.181778 s
+After refinement surface refinement iteration 3 : cells:38505  faces:125111  points:48499
+Cells per refinement level:
+    0	15862
+    1	771
+    2	1764
+    3	5356
+    4	14752
+
+Surface refinement iteration 4
+------------------------------
+
+Marked for refinement due to surface intersection          : 7003 cells.
+Determined cells to refine in = 0.013864 s
+Selected for refinement : 7870 cells (out of 38505)
+Edge intersection testing:
+    Number of edges             : 304505
+    Number of edges to retest   : 235717
+    Number of intersected edges : 30707
+Refined mesh in = 0.591248 s
+After refinement surface refinement iteration 4 : cells:93595  faces:304505  points:117993
+Cells per refinement level:
+    0	15845
+    1	835
+    2	2037
+    3	6056
+    4	22790
+    5	46032
+
+Surface refinement iteration 5
+------------------------------
+
+Marked for refinement due to surface intersection          : 31161 cells.
+Determined cells to refine in = 0.048805 s
+Selected for refinement : 33729 cells (out of 93595)
+Edge intersection testing:
+    Number of edges             : 1062371
+    Number of edges to retest   : 961728
+    Number of intersected edges : 120311
+Refined mesh in = 2.339984 s
+After refinement surface refinement iteration 5 : cells:329698  faces:1062371  points:404219
+Cells per refinement level:
+    0	15833
+    1	888
+    2	2228
+    3	6430
+    4	23788
+    5	65579
+    6	214952
+
+Surface refinement iteration 6
+------------------------------
+
+Marked for refinement due to surface intersection          : 158969 cells.
+Determined cells to refine in = 0.150713 s
+Selected for refinement : 168004 cells (out of 329698)
+Edge intersection testing:
+    Number of edges             : 4784909
+    Number of edges to retest   : 4613007
+    Number of intersected edges : 476845
+Refined mesh in = 11.44275 s
+After refinement surface refinement iteration 6 : cells:1505726  faces:4784909  points:1774942
+Cells per refinement level:
+    0	15827
+    1	917
+    2	2286
+    3	6715
+    4	24622
+    5	63935
+    6	274176
+    7	1117248
+
+Surface refinement iteration 7
+------------------------------
+
+Marked for refinement due to surface intersection          : 99709 cells.
+Determined cells to refine in = 0.48903 s
+Selected for refinement : 106085 cells (out of 1505726)
+Edge intersection testing:
+    Number of edges             : 7122266
+    Number of edges to retest   : 3006878
+    Number of intersected edges : 677252
+Refined mesh in = 13.385337 s
+After refinement surface refinement iteration 7 : cells:2248321  faces:7122266  points:2627154
+Cells per refinement level:
+    0	15826
+    1	916
+    2	2310
+    3	6887
+    4	25242
+    5	64242
+    6	244146
+    7	1888752
+
+Surface refinement iteration 8
+------------------------------
+
+No cells marked for refinement since reached limit 2000000.
+Determined cells to refine in = 0.078066 s
+Selected for refinement : 0 cells (out of 2248321)
+Stopping refining since too few cells selected.
+
+
+Removing mesh beyond surface intersections
+------------------------------------------
+
+Selecting all cells in regions containing any of the points in 1((0 0 0))
+Selected: 2019106 cells.
+Edge intersection testing:
+    Number of edges             : 6725879
+    Number of edges to retest   : 583113
+    Number of intersected edges : 677252
+
+Shell refinement iteration 0
+----------------------------
+
+No cells marked for refinement since reached limit 2000000.
+Determined cells to refine in = 60.055468 s
+Selected for internal refinement : 75626 cells (out of 2019106)
+Edge intersection testing:
+    Number of edges             : 8327414
+    Number of edges to retest   : 4153958
+    Number of intersected edges : 687125
+Refined mesh in = 17.651196 s
+After refinement shell refinement iteration 0 : cells:2548488  faces:8327414  points:3162759
+Cells per refinement level:
+    0	15753
+    1	1306
+    2	3339
+    3	9254
+    4	32652
+    5	91496
+    6	346772
+    7	2047916
+
+Shell refinement iteration 1
+----------------------------
+
+No cells marked for refinement since reached limit 2000000.
+Determined cells to refine in = 4.402113 s
+Selected for internal refinement : 10973 cells (out of 2548488)
++./preprocess.sh:21> rm -rf constant/polyMesh
+./preprocess.sh:22: no matches found: constant/geometry/*.eMesh
++./preprocess.sh:22> true
++./preprocess.sh:23> rm -rf constant/geometry/boat.stl
++./preprocess.sh:24> rm -rf constant/geometry/boats.stl
++./preprocess.sh:25> rm -rf constant/extendedFeatureEdgeMesh
++./preprocess.sh:27> pushd .
++./preprocess.sh:28> cd constant/geometry
++./preprocess.sh:30> [ ! -f boat.stl ']'
++./preprocess.sh:32> MODULES=( hull jib mainsail ) 
++./preprocess.sh:34> [ -f boat.stl ']'
++./preprocess.sh:38> m=hull
++./preprocess.sh:40> sed 's/^solid.*$/solid hull/g;s/^endsolid.*$/endsolid hull/g' hull.stl
++./preprocess.sh:38> m=jib
++./preprocess.sh:40> sed 's/^solid.*$/solid jib/g;s/^endsolid.*$/endsolid jib/g' jib.stl
++./preprocess.sh:38> m=mainsail
++./preprocess.sh:40> sed 's/^solid.*$/solid mainsail/g;s/^endsolid.*$/endsolid mainsail/g' mainsail.stl
++./preprocess.sh:44> boat_angle=20 
++./preprocess.sh:48> surfaceTransformPoints 'translate=(2  1 0)' boat.stl boat1.stl
+/*---------------------------------------------------------------------------*\
+  =========                 |
+  \\      /  F ield         | OpenFOAM: The Open Source CFD Toolbox
+   \\    /   O peration     | Website:  https://openfoam.org
+    \\  /    A nd           | Version:  dev
+     \\/     M anipulation  |
+\*---------------------------------------------------------------------------*/
+Build  : dev-075c358fb902
+Exec   : surfaceTransformPoints translate=(2  1 0) boat.stl boat1.stl
+Date   : Nov 23 2023
+Time   : 20:51:50
+Host   : "brute"
+PID    : 2150069
+I/O    : uncollated
+Case   : /m/work/scratch/koodinimi_KeltainenJaansarkija/yksi_vene_hieno_UUSI_ATM/constant/geometry
+nProcs : 1
+sigFpe : Enabling floating point exception trapping (FOAM_SIGFPE).
+fileModificationChecking : Monitoring run-time modified files using timeStampMaster (fileModificationSkew 10)
+allowSystemOperations : Allowing user-supplied system call operations
+
+// * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * //
+Reading surf from "boat.stl" ...
+Writing surf to "boat1.stl" ...
+End
+
++./preprocess.sh:50> sed 's/hull/hull1/g;s/mainsail/mainsail1/g;s/jib/jib1/g' boat1.stl
++./preprocess.sh:53> surfaceTransformPoints 'Rz=-20' boats.stl boats.stl
+/*---------------------------------------------------------------------------*\
+  =========                 |
+  \\      /  F ield         | OpenFOAM: The Open Source CFD Toolbox
+   \\    /   O peration     | Website:  https://openfoam.org
+    \\  /    A nd           | Version:  dev
+     \\/     M anipulation  |
+\*---------------------------------------------------------------------------*/
+Build  : dev-075c358fb902
+Exec   : surfaceTransformPoints Rz=-20 boats.stl boats.stl
+Date   : Nov 23 2023
+Time   : 20:51:51
+Host   : "brute"
+PID    : 2150071
+I/O    : uncollated
+Case   : /m/work/scratch/koodinimi_KeltainenJaansarkija/yksi_vene_hieno_UUSI_ATM/constant/geometry
+nProcs : 1
+sigFpe : Enabling floating point exception trapping (FOAM_SIGFPE).
+fileModificationChecking : Monitoring run-time modified files using timeStampMaster (fileModificationSkew 10)
+allowSystemOperations : Allowing user-supplied system call operations
+
+// * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * //
+Reading surf from "boats.stl" ...
+Writing surf to "boats.stl" ...
+End
+
++./preprocess.sh:57> surfaceTransformPoints 'translate=(0 0 -0.7)' boats.stl boats.stl
+/*---------------------------------------------------------------------------*\
+  =========                 |
+  \\      /  F ield         | OpenFOAM: The Open Source CFD Toolbox
+   \\    /   O peration     | Website:  https://openfoam.org
+    \\  /    A nd           | Version:  dev
+     \\/     M anipulation  |
+\*---------------------------------------------------------------------------*/
+Build  : dev-075c358fb902
+Exec   : surfaceTransformPoints translate=(0 0 -0.7) boats.stl boats.stl
+Date   : Nov 23 2023
+Time   : 20:51:52
+Host   : "brute"
+PID    : 2150072
+I/O    : uncollated
+Case   : /m/work/scratch/koodinimi_KeltainenJaansarkija/yksi_vene_hieno_UUSI_ATM/constant/geometry
+nProcs : 1
+sigFpe : Enabling floating point exception trapping (FOAM_SIGFPE).
+fileModificationChecking : Monitoring run-time modified files using timeStampMaster (fileModificationSkew 10)
+allowSystemOperations : Allowing user-supplied system call operations
+
+// * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * //
+Reading surf from "boats.stl" ...
+Writing surf to "boats.stl" ...
+End
+
++./preprocess.sh:60> rm -rf boat1.stl
++./preprocess.sh:61> popd
++./preprocess.sh:64> blockMesh
+/*---------------------------------------------------------------------------*\
+  =========                 |
+  \\      /  F ield         | OpenFOAM: The Open Source CFD Toolbox
+   \\    /   O peration     | Website:  https://openfoam.org
+    \\  /    A nd           | Version:  dev
+     \\/     M anipulation  |
+\*---------------------------------------------------------------------------*/
+Build  : dev-075c358fb902
+Exec   : blockMesh
+Date   : Nov 23 2023
+Time   : 20:51:53
+Host   : "brute"
+PID    : 2150075
+I/O    : uncollated
+Case   : /m/work/scratch/koodinimi_KeltainenJaansarkija/yksi_vene_hieno_UUSI_ATM
+nProcs : 1
+sigFpe : Enabling floating point exception trapping (FOAM_SIGFPE).
+fileModificationChecking : Monitoring run-time modified files using timeStampMaster (fileModificationSkew 10)
+allowSystemOperations : Allowing user-supplied system call operations
+
+// * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * //
+Create time
+
+Expanding #calc at line 29 in file "/m/work/scratch/koodinimi_KeltainenJaansarkija/yksi_vene_hieno_UUSI_ATM/system/controlDict/functions/forceCoeffs_jib1"
+Expanding #calc at line 48 in file "/m/work/scratch/koodinimi_KeltainenJaansarkija/yksi_vene_hieno_UUSI_ATM/system/controlDict/functions/forceCoeffs_mainsail1"
+Expanding #calc at line 67 in file "/m/work/scratch/koodinimi_KeltainenJaansarkija/yksi_vene_hieno_UUSI_ATM/system/controlDict/functions/forceCoeffs_rig1"
+Reading "blockMeshDict"
+
+Creating block mesh from
+    "system/blockMeshDict"
+No non-linear block edges defined
+No non-planar block faces defined
+Creating topology blocks
+Creating topology patches
+
+Creating block mesh topology
+
+Check topology
+
+	Basic statistics
+		Number of internal faces : 0
+		Number of boundary faces : 6
+		Number of defined boundary faces : 6
+		Number of undefined boundary faces : 0
+	Checking patch -> block consistency
+
+Creating block offsets
+Creating merge list .
+
+Creating polyMesh from blockMesh
+Creating patches
+Creating cells
+Creating points with scale 1
+    Block 0 cell size :
+        i : 1.25
+        j : 1.5
+        k : 0.5
+
+There are no merge patch pairs edges
+
+Writing polyMesh
+----------------
+Mesh Information
+----------------
+  boundingBox: (-30 -15 0) (20 15 10)
+  nPoints: 18081
+  nCells: 16000
+  nFaces: 50000
+  nInternalFaces: 46000
+----------------
+Patches
+----------------
+  patch 0 (start: 46000 size: 400) name: outlet
+  patch 1 (start: 46400 size: 400) name: inlet
+  patch 2 (start: 46800 size: 1600) name: sides
+  patch 3 (start: 48400 size: 800) name: sea
+  patch 4 (start: 49200 size: 800) name: top
+
+End
+
++./preprocess.sh:66> snappyHexMesh
+/*---------------------------------------------------------------------------*\
+  =========                 |
+  \\      /  F ield         | OpenFOAM: The Open Source CFD Toolbox
+   \\    /   O peration     | Website:  https://openfoam.org
+    \\  /    A nd           | Version:  dev
+     \\/     M anipulation  |
+\*---------------------------------------------------------------------------*/
+Build  : dev-075c358fb902
+Exec   : snappyHexMesh
+Date   : Nov 23 2023
+Time   : 20:51:54
+Host   : "brute"
+PID    : 2150076
+I/O    : uncollated
+Case   : /m/work/scratch/koodinimi_KeltainenJaansarkija/yksi_vene_hieno_UUSI_ATM
+nProcs : 1
+sigFpe : Enabling floating point exception trapping (FOAM_SIGFPE).
+fileModificationChecking : Monitoring run-time modified files using timeStampMaster (fileModificationSkew 10)
+allowSystemOperations : Allowing user-supplied system call operations
+
+// * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * //
+Create time
+
+Expanding #calc at line 29 in file "/m/work/scratch/koodinimi_KeltainenJaansarkija/yksi_vene_hieno_UUSI_ATM/system/controlDict/functions/forceCoeffs_jib1"
+Expanding #calc at line 48 in file "/m/work/scratch/koodinimi_KeltainenJaansarkija/yksi_vene_hieno_UUSI_ATM/system/controlDict/functions/forceCoeffs_mainsail1"
+Expanding #calc at line 67 in file "/m/work/scratch/koodinimi_KeltainenJaansarkija/yksi_vene_hieno_UUSI_ATM/system/controlDict/functions/forceCoeffs_rig1"
+Create mesh for time = 10
+
+Read mesh in = 0.185295 s
+Reading "snappyHexMeshDict"
+
+
+Overall mesh bounding box  : (-30 -15 0) (20 15 10)
+Relative tolerance         : 1e-06
+Absolute matching distance : 5.9160797831e-05
+
+Reading refinement surfaces...
+Read refinement surfaces in = 0.175416 s
+
+Reading refinement regions...
+Refinement level 3 for all cells inside refineMentBox
+Read refinement regions in = 8.7e-05 s
+
+Reading features...
+Read features in = 3.1e-05 s
+
+
+Determining initial surface intersections
+-----------------------------------------
+
+Edge intersection testing:
+    Number of edges             : 50000
+    Number of edges to retest   : 50000
+    Number of intersected edges : 23
+Calculated surface intersections in = 0.284732 s
+
+Initial mesh : cells:16000  faces:50000  points:18081
+Cells per refinement level:
+    0	16000
+
+Adding patches for surface regions
+----------------------------------
+
+Patch Type                Region                        
+----- ----                ------                        
+boats:
+
+5     wall                hull1                         
+6     wall                jib1                          
+7     wall                mainsail1                     
+
+Added patches in = 0.001836 s
+
+Selecting distributor none
+Cell selection insidePoints: 1((0 0 0))
+
+Refinement phase
+----------------
+
+Found point (0 0 0) in cell 383 on processor 0
+
+Surface refinement iteration 0
+------------------------------
+
+Marked for refinement due to surface intersection          : 36 cells.
+Determined cells to refine in = 0.106634 s
+Selected for refinement : 36 cells (out of 16000)
+Edge intersection testing:
+    Number of edges             : 50936
+    Number of edges to retest   : 1457
+    Number of intersected edges : 93
+Refined mesh in = 0.056716 s
+After refinement surface refinement iteration 0 : cells:16252  faces:50936  points:18540
+Cells per refinement level:
+    0	15964
+    1	288
+
+Surface refinement iteration 1
+------------------------------
+
+Marked for refinement due to surface intersection          : 114 cells.
+Determined cells to refine in = 0.001198 s
+Selected for refinement : 148 cells (out of 16252)
+Edge intersection testing:
+    Number of edges             : 54563
+    Number of edges to retest   : 5083
+    Number of intersected edges : 412
+Refined mesh in = 0.057126 s
+After refinement surface refinement iteration 1 : cells:17288  faces:54563  points:20135
+Cells per refinement level:
+    0	15921
+    1	527
+    2	840
+
+Surface refinement iteration 2
+------------------------------
+
+Marked for refinement due to surface intersection          : 495 cells.
+Determined cells to refine in = 0.002349 s
+Selected for refinement : 600 cells (out of 17288)
+Edge intersection testing:
+    Number of edges             : 68693
+    Number of edges to retest   : 19080
+    Number of intersected edges : 1770
+Refined mesh in = 0.085634 s
+After refinement surface refinement iteration 2 : cells:21488  faces:68693  points:25950
+Cells per refinement level:
+    0	15881
+    1	700
+    2	1603
+    3	3304
+
+Surface refinement iteration 3
+------------------------------
+
+Marked for refinement due to surface intersection          : 2150 cells.
+Determined cells to refine in = 0.005188 s
+Selected for refinement : 2431 cells (out of 21488)
+Edge intersection testing:
+    Number of edges             : 125111
+    Number of edges to retest   : 73685
+    Number of intersected edges : 8074
+Refined mesh in = 0.206355 s
+After refinement surface refinement iteration 3 : cells:38505  faces:125111  points:48499
+Cells per refinement level:
+    0	15862
+    1	771
+    2	1764
+    3	5356
+    4	14752
+
+Surface refinement iteration 4
+------------------------------
+
+Marked for refinement due to surface intersection          : 7003 cells.
+Determined cells to refine in = 0.015943 s
+Selected for refinement : 7870 cells (out of 38505)
+Edge intersection testing:
+    Number of edges             : 304505
+    Number of edges to retest   : 235717
+    Number of intersected edges : 30707
+Refined mesh in = 0.635054 s
+After refinement surface refinement iteration 4 : cells:93595  faces:304505  points:117993
+Cells per refinement level:
+    0	15845
+    1	835
+    2	2037
+    3	6056
+    4	22790
+    5	46032
+
+Surface refinement iteration 5
+------------------------------
+
+Marked for refinement due to surface intersection          : 31161 cells.
+Determined cells to refine in = 0.047849 s
+Selected for refinement : 33729 cells (out of 93595)
+Edge intersection testing:
+    Number of edges             : 1062371
+    Number of edges to retest   : 961728
+    Number of intersected edges : 120311
+Refined mesh in = 2.641011 s
+After refinement surface refinement iteration 5 : cells:329698  faces:1062371  points:404219
+Cells per refinement level:
+    0	15833
+    1	888
+    2	2228
+    3	6430
+    4	23788
+    5	65579
+    6	214952
+
+Surface refinement iteration 6
+------------------------------
+
+Marked for refinement due to surface intersection          : 158969 cells.
+Determined cells to refine in = 0.185205 s
+Selected for refinement : 168004 cells (out of 329698)
+Edge intersection testing:
+    Number of edges             : 4784909
+    Number of edges to retest   : 4613007
+    Number of intersected edges : 476845
+Refined mesh in = 11.859464 s
+After refinement surface refinement iteration 6 : cells:1505726  faces:4784909  points:1774942
+Cells per refinement level:
+    0	15827
+    1	917
+    2	2286
+    3	6715
+    4	24622
+    5	63935
+    6	274176
+    7	1117248
+
+Surface refinement iteration 7
+------------------------------
+
+Marked for refinement due to surface intersection          : 99709 cells.
+Determined cells to refine in = 0.528151 s
+Selected for refinement : 106085 cells (out of 1505726)
+Edge intersection testing:
+    Number of edges             : 7122266
+    Number of edges to retest   : 3006878
+    Number of intersected edges : 677252
+Refined mesh in = 13.990262 s
+After refinement surface refinement iteration 7 : cells:2248321  faces:7122266  points:2627154
+Cells per refinement level:
+    0	15826
+    1	916
+    2	2310
+    3	6887
+    4	25242
+    5	64242
+    6	244146
+    7	1888752
+
+Surface refinement iteration 8
+------------------------------
+
+No cells marked for refinement since reached limit 2000000.
+Determined cells to refine in = 0.079224 s
+Selected for refinement : 0 cells (out of 2248321)
+Stopping refining since too few cells selected.
+
+
+Removing mesh beyond surface intersections
+------------------------------------------
+
+Selecting all cells in regions containing any of the points in 1((0 0 0))
+Selected: 2019106 cells.
+Edge intersection testing:
+    Number of edges             : 6725879
+    Number of edges to retest   : 583113
+    Number of intersected edges : 677252
+
+Shell refinement iteration 0
+----------------------------
+
+No cells marked for refinement since reached limit 2000000.
+Determined cells to refine in = 61.884262 s
+Selected for internal refinement : 75626 cells (out of 2019106)
+Edge intersection testing:
+    Number of edges             : 8327414
+    Number of edges to retest   : 4153958
+    Number of intersected edges : 687125
+Refined mesh in = 18.418964 s
+After refinement shell refinement iteration 0 : cells:2548488  faces:8327414  points:3162759
+Cells per refinement level:
+    0	15753
+    1	1306
+    2	3339
+    3	9254
+    4	32652
+    5	91496
+    6	346772
+    7	2047916
+
+Shell refinement iteration 1
+----------------------------
+
+No cells marked for refinement since reached limit 2000000.
+Determined cells to refine in = 4.525047 s
+Selected for internal refinement : 10973 cells (out of 2548488)
+Edge intersection testing:
+    Number of edges             : 8559377
+    Number of edges to retest   : 835585
+    Number of intersected edges : 687692
+Refined mesh in = 15.203207 s
+After refinement shell refinement iteration 1 : cells:2625299  faces:8559377  points:3241075
+Cells per refinement level:
+    0	15698
+    1	1647
+    2	3874
+    3	10501
+    4	36391
+    5	107023
+    6	396785
+    7	2053380
+
+Shell refinement iteration 2
+----------------------------
+
+No cells marked for refinement since reached limit 2000000.
+Determined cells to refine in = 3.136229 s
+Selected for internal refinement : 1694 cells (out of 2625299)

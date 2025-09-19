@@ -1,0 +1,8 @@
+#!/bin/zsh
+
+
+decomposePar -force
+mpirun -np 40 foamRun -solver incompressibleFluid -parallel 
+reconstructPar
+
+#------------------------------------------------------------------------------

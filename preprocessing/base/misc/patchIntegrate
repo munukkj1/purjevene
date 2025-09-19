@@ -1,0 +1,21 @@
+/*--------------------------------*- C++ -*----------------------------------*\
+  =========                 |
+  \\      /  F ield         | OpenFOAM: The Open Source CFD Toolbox
+   \\    /   O peration     | Website:  https://openfoam.org
+    \\  /    A nd           | Version:  dev
+     \\/     M anipulation  |
+-------------------------------------------------------------------------------
+Description
+    Calculates the surface integral of fields on a patch.
+
+\*---------------------------------------------------------------------------*/
+
+patch   "(jib|mainsail)(1|2)?";
+
+fields  (); // No fields necessary for surface area
+
+operation areaIntegrate;
+
+#includeEtc "caseDicts/postProcessing/surfaceFieldValue/patchValue.cfg"
+
+// ************************************************************************* //

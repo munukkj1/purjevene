@@ -1,0 +1,53 @@
+/*--------------------------------*- C++ -*----------------------------------*\
+  =========                 |
+  \\      /  F ield         | OpenFOAM: The Open Source CFD Toolbox
+   \\    /   O peration     | Website:  https://openfoam.org
+    \\  /    A nd           | Version:  dev
+     \\/     M anipulation  |
+\*---------------------------------------------------------------------------*/
+FoamFile
+{
+    format      ascii;
+    class       volScalarField;
+    object      p;
+}
+// * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * //
+
+dimensions      [0 2 -2 0 0 0 0];
+
+internalField   uniform 0;
+
+boundaryField
+{
+    
+
+    outlet
+    {
+        type            fixedValue;
+        value           uniform 0;
+    }
+
+    "(top|inlet|sea)"
+    {
+        type            zeroGradient;
+    }
+    
+    "(mainsail|jib|hull)(1|2)?"
+    {
+        type            zeroGradient;
+    }
+    
+    
+    sides
+    {
+    	
+        type 		outletInlet; 
+        //inflow => zerogradient, muuten 0 eli sillon kun virtaa sisään
+        //yrittää huomioida sen, että toiselta sivulta voi virrata sisään ja toiselta ulos. Tällöin pelkkä zerogradient molemmilla ei käy, eikä toisaalta käy fixedvalue 0 moellemmilla.
+        outletValue	uniform 0;
+        value		uniform	0;
+    }
+	
+}
+
+// ************************************************************************* //
